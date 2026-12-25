@@ -551,7 +551,7 @@ function boot(hot) {
   if (!LEVELS.some(l => l[0] === S.level)) S.level = '1';
   render();
 }
-boot();
+boot({});
 
 // expose internals for tests (harmless in the browser)
 window.__HL = { schedule, fmtIvl, markActive, streakNow, get S() { return S; }, set S(v) { S = v; } };
