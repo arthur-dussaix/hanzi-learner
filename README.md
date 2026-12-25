@@ -1,5 +1,7 @@
 # Hanzi Learner
 
+**Try it here: https://arthur-dussaix.github.io/hanzi-learner/**
+
 A minimal web app for learning Mandarin vocabulary. It covers all of **HSK 3.0, levels 1 to 9** (10,940 words), using the HSK syllabus published in November 2025.
 
 ## Features
@@ -22,12 +24,6 @@ python3 -m http.server 8000
 ```
 
 Opening `index.html` directly from disk won't work, because the word lists are loaded with `fetch`.
-
-### GitHub Pages
-
-1. Push this folder to a GitHub repository.
-2. Go to **Settings › Pages** and choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. The app will be live at `https://<your-username>.github.io/<repo-name>/`.
 
 ## Project layout
 
